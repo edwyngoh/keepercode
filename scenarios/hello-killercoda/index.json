@@ -1,0 +1,7 @@
+{
+  "title": "Hello KillerCoda",
+  "description": "My first KillerCoda scenario",
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
